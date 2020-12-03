@@ -1,3 +1,3 @@
 <img src="https://static.poro.gg/images/lol/items/10.23-pbe/6673.png"> <br>
 Arcoescudo Inmortal te otorga daño con vida y escudo, bien para tanques ofensivos.
-[[Items#Miticos]]
+<br>[[Items#Miticos|Miticos]]
