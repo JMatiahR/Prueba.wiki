@@ -1,4 +1,4 @@
-=== Inicio ===
+Inicio
 [[|<img src=" " width="40">]]
 [[centinelainvisible|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/3340.png" width="40">]]
 [[alteracionvisionlejana|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/3363.png" width="40">]]
@@ -20,7 +20,7 @@
 [[sacrificar|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/1083.png " width="40">]]
 [[pocioncorrupcion|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/2033.png " width="40">]]
 
-=== Basicos ===
+Basicos
 
 [[perlarejuvenecimiento|<img src=" https://static.poro.gg/images/lol/items/10.23-pbe/1006.png" width="40">]]
 [[amuletohadas|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/1004.png " width="40">]]
@@ -39,7 +39,7 @@
 [[varagrande|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/1058.png " width="40">]]
 [[espadon|<img src=" https://static.poro.gg/images/lol/items/10.23-pbe/1038.png" width="40">]]
 
-=== Épicos ===
+Épicos
 [[brazalcristalino|<img src=" https://static.poro.gg/images/lol/items/10.23-pbe/3801.png" width="40">]]
 [[fragmentokircheis|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/2015.png " width="40">]]
 [[brillo|<img src=" https://static.poro.gg/images/lol/items/10.23-pbe/3057.png" width="40">]]
@@ -89,7 +89,7 @@
 [[ultimosuspiro|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/3035.png " width="40">]]
 [[egidalegion|<img src="https://static.wikia.nocookie.net/leagueoflegends/images/a/a7/%C3%89gida_de_la_Legi%C3%B3n_objeto.png/revision/latest/scale-to-width-down/40?cb=20201111034613&path-prefix=es " width="40">]]
 
-=== Legendarios ===
+Legendarios
 
 [[robaalmasmejai|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/3041.png " width="40">]]
 [[putrificadorquimtech|<img src=" https://static.poro.gg/images/lol/items/10.23-pbe/3011.png" width="40">]]
@@ -153,7 +153,7 @@
 [[rencorserylda|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6694.png " width="40">]]
 [[sombreromortifero|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/3089.png " width="40">]]
 
-== Miticos ==
+Miticos
 
 [[cantoguerrashurelya|<img src="https://static.wikia.nocookie.net/leagueoflegends/images/0/06/Canto_de_Guerra_de_Shurelya_objeto.png/revision/latest/scale-to-width-down/40?cb=20201111034346&path-prefix=es" width="40">]]
 [[relicariosolarihierro|<img src=" https://static.poro.gg/images/lol/items/10.23-pbe/3190.png" width="40">]]
