@@ -1,0 +1,2 @@
+<img src="https://static.poro.gg/images/lol/items/10.23-pbe/3152.png"><br>
+Cinturón Cohete Hextech te otorga poder habilidad, penetracion magica, vida, <b>activa:</b>deslizamiento, movimiento, reinicio ataque básico.
