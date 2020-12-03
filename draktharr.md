@@ -1,0 +1,2 @@
+<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6691.png"><br>
+Crepuscular de Draktharr te otorga aceleración habilidad, daño, letalidad, ralentizar, derribos: invisibilidad, restablece tiempo.
