@@ -1,0 +1,2 @@
+<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6664.png"><br>
+Quimotanque Turbo te otorga armadura, resistencia mágica, vida, daño mínimo, tenacidad y resistencia a ralentización, <b>activa:</b> movimiento, fantasma, ralentización.
