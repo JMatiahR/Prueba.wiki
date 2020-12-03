@@ -1,4 +1,3 @@
-
 == Inicio ==
 [[|<img src=" " width="40">]]
 [[centinelainvisible|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/3340.png" width="40">]]
@@ -153,6 +152,32 @@
 [[cuchillasraudas|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6675.png " width="40">]]
 [[rencorserylda|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6694.png " width="40">]]
 [[sombreromortifero|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/3089.png " width="40">]]
+
+== Miticos ==
+
+[[cantoguerrashurelya|<img src="https://static.wikia.nocookie.net/leagueoflegends/images/0/06/Canto_de_Guerra_de_Shurelya_objeto.png/revision/latest/scale-to-width-down/40?cb=20201111034346&path-prefix=es" width="40">]]
+[[relicariosolarihierro|<img src=" https://static.poro.gg/images/lol/items/10.23-pbe/3190.png" width="40">]]
+[[mandatoimperial|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/4005.png " width="40">]]
+[[renovadorpiedralunar|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6617.png " width="40">]]
+[[egidafuegosolar|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/3068.png " width="40">]]
+[[cinturoncohete|<img src=" https://static.poro.gg/images/lol/items/10.23-pbe/3152.png" width="40">]]
+[[agrietador|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/4633.png " width="40">]]
+[[cosechadornocturno|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/4636.png " width="40">]]
+[[guanteletefuego|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6662.png " width="40">]]
+[[quimotanqueturbo|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6664.png " width="40">]]
+[[draktharr|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6691.png " width="40">]]
+[[eclipse|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6692.png " width="40">]]
+[[garramerodeador|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6693.png " width="40">]]
+[[bebedorsangre|<img src=" https://static.poro.gg/images/lol/items/10.23-pbe/6630.png" width="40">]]
+[[rompeavances|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6631.png " width="40">]]
+[[cercenadordivino|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6632.png " width="40">]]
+[[trinidad|<img src=" https://static.poro.gg/images/lol/items/10.23-pbe/3078.png" width="40">]]
+[[liandry|<img src=" https://static.poro.gg/images/lol/items/10.23-pbe/6653.png" width="40">]]
+[[tempestadluden|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6655.png " width="40">]]
+[[hieloeterno|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6656.png " width="40">]]
+[[fuerzaviento|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6671.png " width="40">]]
+[[matakrakens|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6672.png " width="40">]]
+[[arcoescudo|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/6673.png " width="40">]]
 [[|<img src=" " width="40">]]
 [[|<img src=" " width="40">]]
 [[|<img src=" " width="40">]]
