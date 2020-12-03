@@ -1,0 +1,1 @@
+Relicario de los Solari de Hierro te otorga mucha armadura, vida, resistencia mágica, <b>activa:</b> escudo a aliados
