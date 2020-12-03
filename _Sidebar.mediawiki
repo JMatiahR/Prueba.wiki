@@ -1,3 +1,4 @@
 [[Items|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/3094.png" width="25">]] [[Items]]<br>
-<b>------------------------------------</b>
+<b>------</b>
+<br>
 [[Campeones|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/MissFortune.png" width="25">]] [[Campeones]]
