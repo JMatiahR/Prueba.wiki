@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/0/06/Canto_de_Guerra_de_Shurelya_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034346&path-prefix=es">
+Canto de Guerra de Shurelya te otorga vida, movimiento, aceleración habilidad, regeneración mana básica, <b>activa:</b> movimiento, daño mágico.
