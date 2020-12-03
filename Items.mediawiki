@@ -1,3 +1,5 @@
+
+== Inicio ==
 [[|<img src=" " width="40">]]
 [[centinelainvisible|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/3340.png" width="40">]]
 [[alteracionvisionlejana|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/3363.png" width="40">]]
@@ -18,7 +20,9 @@
 [[espadadoran|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/1055.png " width="40">]]
 [[sacrificar|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/1083.png " width="40">]]
 [[pocioncorrupcion|<img src="https://static.poro.gg/images/lol/items/10.23-pbe/2033.png " width="40">]]
-[[|<img src=" " width="40">]]
+
+== Basicos ==
+
 [[|<img src=" " width="40">]]
 [[|<img src=" " width="40">]]
 [[|<img src=" " width="40">]]
