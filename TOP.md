@@ -1,0 +1,6 @@
+[[aatrox|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/Aatrox.png" width="40">]]
+[[|<img src="" width="40">]]
+[[|<img src="" width="40">]]
+[[|<img src="" width="40">]]
+[[|<img src="" width="40">]]
+[[|<img src="" width="40">]]
