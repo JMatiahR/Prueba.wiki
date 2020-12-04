@@ -1,3 +1,8 @@
+| [[TOP]]
+| [[MID]]
+| [[JUNGLA]]
+| [[ADC]]
+| [[SUPPORT]] |<br>
 [[aatrox|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/Aatrox.png" width="45">]]
 [[ahri|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/Ahri.png" width="45">]]
 [[akali|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/Akali.png" width="45">]]
