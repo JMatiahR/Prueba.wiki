@@ -41,7 +41,7 @@
 [[tryndamere|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/Tryndamere.png" width="40">]]
 [[urgot|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/Urgot.png" width="40">]]
 [[vayne|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/Vayne.png" width="40">]]
-[[vladimir|<img src="https://poro.gg/images/lol/role/mid-on.svg" width="40">]]
+[[vladimir|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/Vladimir.png" width="40">]]
 [[volibear|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/Volibear.png" width="40">]]
 [[wukong|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/MonkeyKing.png" width="40">]]
 [[yone|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/Yone.png" width="40">]]
