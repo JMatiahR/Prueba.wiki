@@ -60,7 +60,7 @@
 [[kayle|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/Kayle.png" width="45">]]
 [[kayne|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/Kayn.png" width="45">]]
 [[kennen|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/Kennen.png" width="45">]]
-[[khazix|<img src="" width="45">]]
+[[khazix|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/Khazix.png" width="45">]]
 [[kindred|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/Kindred.png" width="45">]]
 [[kled|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/Kled.png" width="45">]]
 [[kogmaw|<img src="https://ddragon.leagueoflegends.com/cdn/10.24.1/img/champion/KogMaw.png" width="45">]]
