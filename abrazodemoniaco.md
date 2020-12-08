@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/b/b0/Abrazo_Demon%C3%ADaco_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034111&path-prefix=es"><br>
+Abrazo demoniaco te otorga mucho poder habilidad, vida, armadura, resistencia magica.
