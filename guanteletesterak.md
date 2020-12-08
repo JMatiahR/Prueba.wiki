@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/a/a6/Guantelete_de_Sterak_objeto.png/revision/latest/scale-to-width-down/64?cb=20181212025350&path-prefix=es"><br>
+Guantelete de Sterak te otorga daño, vida, curación, escudo.
