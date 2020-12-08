@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/1/11/Hoja_Carmes%C3%AD_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034907&path-prefix=es"><br>
+Hoja Carmesí te otorga daño, letalidad, vampirismo, velocidad ataque.
