@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/2/23/Amanecer_Plateado_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034128&path-prefix=es"><br>
+Amanecer Plateado te otorga daño, vida, resistencia mágica, activa: elimina control masas.
