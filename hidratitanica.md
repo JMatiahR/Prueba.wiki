@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/f/fb/Hidra_Tit%C3%A1nica_objeto.png/revision/latest/scale-to-width-down/64?cb=20181212030123&path-prefix=es"><br>
+Hidra Titanica te otorga vida, daño.
