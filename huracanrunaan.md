@@ -1,0 +1,1 @@
+Huracán de Runaan te da velocidad ataque, daño, movimiento, rayos a enemigos cercanos.
