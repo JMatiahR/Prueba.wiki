@@ -1,0 +1,1 @@
+Espada del rey arruinado te otorga daño, velocidad ataque, robo vida, <b>activa:</b> daño mágico, movimiento.
