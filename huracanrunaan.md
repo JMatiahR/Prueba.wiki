@@ -1,1 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/e/e6/Hurac%C3%A1n_de_Runaan_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034927&path-prefix=es"><br>
 Huracán de Runaan te da velocidad ataque, daño, movimiento, rayos a enemigos cercanos.
