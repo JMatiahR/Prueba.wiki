@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/4/46/Cuchillas_Raudas_de_Navori_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034548&path-prefix=es"><br>
+Cuchillas Raudas de Navori te otorga daño, aceleración habilidad, reducen tiempo enfriamiento.
