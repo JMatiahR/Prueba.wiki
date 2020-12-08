@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/6/6b/Fauces_de_Malmortius_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034740&path-prefix=es"><br>
+Fauces de Malmortius te otorga daño, resistencia mágica, escudo.
