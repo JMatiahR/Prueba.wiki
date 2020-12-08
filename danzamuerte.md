@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/e/e5/Danza_de_la_Muerte_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034559&path-prefix=es"><br>
+Danza de la Muerte te otorga daño, armadura, daño verdadero, movimiento, vida.
