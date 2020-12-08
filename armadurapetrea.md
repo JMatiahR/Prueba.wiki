@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/9/9b/Armadura_P%C3%A9trea_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034211&path-prefix=es"><br>
+Armadura Pétrea te otorga mucha armadura, resistencia mágica, activa: escudo.
