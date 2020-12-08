@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/4/48/La_Sanguinaria_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034940&path-prefix=es"><br>
+La Sanguinaria te otorga mucho daño, robo vida, escudo.
