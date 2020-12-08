@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/2/22/El_Coleccionista_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034619&path-prefix=es"><br>
+El Coleccionista te otorga daño, critico, letalidad, ejecución.
