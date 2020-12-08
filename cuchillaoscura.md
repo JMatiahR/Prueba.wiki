@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/b/bf/Cuchilla_Oscura_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034546&path-prefix=es"><br>
+Cuchilla Oscura te otorga daño, vida, aceleracion habilidad, reducción armadura.
