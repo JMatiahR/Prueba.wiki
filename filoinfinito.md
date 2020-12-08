@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/0/00/Filo_del_Infinito_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034758&path-prefix=es"><br>
+Filo del Infinito te otorga mucho daño, golpe critico.
