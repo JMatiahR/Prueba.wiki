@@ -1,1 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/a/a4/Rencor_de_Serylda_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111035228&path-prefix=es"><br>
 Rencor de Serylda te otorga penetracion armadura, daño, ralentización.
