@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/2/2c/Sombrero_Mort%C3%ADfero_de_Rabadon_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111035255&path-prefix=es"><br>
+Sombrero Mortífero de Rabadon te otorga mucho poder de habilidad, aumenta tu poder habilidad.
