@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/0/00/Al_Filo_de_la_Cordura_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034115&path-prefix=es"><br>
+Al Filo de la Cordura te otorga resistencia mágica, movimiento, daño.
