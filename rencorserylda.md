@@ -1,0 +1,1 @@
+Rencor de Serylda te otorga penetracion armadura, daño, ralentización.
