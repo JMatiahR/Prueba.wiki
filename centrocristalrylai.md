@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/f/f6/Cetro_de_Cristal_de_Rylai_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034419&path-prefix=es"><br>
+Cetro de Cristal de Rylai te otorga mucho poder habilidad, vida, ralentización.
