@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/c/cb/Cimitarra_Mercurial_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034431&path-prefix=es"><br>
+Cimitarra Mercurial te otorga daño, critico, resistencia mágica, activa: eliminar debilitaciones y otorga movimiento.
