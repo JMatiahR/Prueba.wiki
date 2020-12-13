@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/e/ee/Filo_de_la_Noche_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034751&path-prefix=es"><br>
+Filo de la Noche te otorga daño, letalidad, vida, activa: escudo.
