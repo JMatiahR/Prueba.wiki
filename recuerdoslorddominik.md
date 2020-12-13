@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/d/db/Recuerdos_de_Lord_Dominik_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111035202&path-prefix=es"><br>
+Recuerdos de Lord Dominik te otorga penetracion armadura, daño, critico.
