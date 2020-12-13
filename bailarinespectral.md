@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/f/fb/Bailar%C3%ADn_Espectral_objeto.png/revision/latest/scale-to-width-down/64?cb=20181212023602&path-prefix=es"><br>
+Bailarín Espectral te otorga velocidad ataque, critico, movimiento, velocidad ataque.
