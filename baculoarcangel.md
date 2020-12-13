@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/8/86/B%C3%A1culo_del_Arc%C3%A1ngel_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034226&path-prefix=es"><br>
+Báculo del Arcángel te otorga mucho poder habilidad, mana.
