@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/4/43/Apariencia_Espiritual_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034145&path-prefix=es"><br>
+Apariencia Espiritual te otorga resistencia mágica, vida, curaciones y protecciones recibidas aumentadas.
