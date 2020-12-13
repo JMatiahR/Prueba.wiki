@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/d/d9/%C3%81ngel_Guardi%C3%A1n_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034137&path-prefix=es"><br>
+Angel Guardian te otorga armadura, daño, revivir
