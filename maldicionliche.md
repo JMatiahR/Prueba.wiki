@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/8/81/Maldici%C3%B3n_del_Liche_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111035007&path-prefix=es"><br>
+Maldición del Liche te otorga mucho poder habilidad, velocidad movimiento, daño
