@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/a/a7/Armadura_de_Warmog_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034204&path-prefix=es"><br>
+Armadura de Warmog te otorga mucha vida, regeneración vida, aceleracion habilidad
