@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/5/54/Saqueador_de_Esencias_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111035247&path-prefix=es"><br>
+Saqueador de Esencias te otorga daño, aceleracion habilidad, critico, mana.
