@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/1/18/Colmillo_de_Serpiente_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034449&path-prefix=es"><br>
+Colmillo de Serpiente te otorga daño, letalidad.
