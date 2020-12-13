@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/4/45/Placa_del_Hombre_Muerto_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111035107&path-prefix=es"><br>
+Placa del Hombre Muerto te otorga armadura, vida, movimiento, ralentización.
