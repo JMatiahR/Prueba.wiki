@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/2/2d/Espada_de_la_Penumbra_objeto.png/revision/latest/scale-to-width-down/64?cb=20201115001136&path-prefix=es"><br>
+Espada de la Penumbra te otorga daño, letalidad, eliminar centinelas.
