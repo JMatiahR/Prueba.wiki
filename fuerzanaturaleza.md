@@ -1,0 +1,2 @@
+<img src="https://static.wikia.nocookie.net/leagueoflegends/images/8/8d/Fuerza_de_la_Naturaleza_objeto.png/revision/latest/scale-to-width-down/64?cb=20201111034813&path-prefix=es"><br>
+Fuerza de la Naturaleza te otorga resistencia mágica, vida, movimiento.
